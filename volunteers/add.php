@@ -1,6 +1,4 @@
-### Filename: `volunteers/add.php`
 
-```php
 <?php
 require_once("../config/database.php");
 
